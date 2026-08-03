@@ -25,7 +25,7 @@ src/main/java/com/iamlab/
 
 ---
 
-## PASSO 1 — Subir o Keycloak
+## PASSO 1: Subir o Keycloak
 
 ```bash
 docker-compose up -d
@@ -35,7 +35,7 @@ Aguarde ~30s e acesse: http://localhost:8080
 
 ---
 
-## PASSO 2 — Configurar o Keycloak
+## PASSO 2: Configurar o Keycloak
 
 Faça login com `admin` / `admin` e execute:
 
@@ -63,7 +63,7 @@ Faça login com `admin` / `admin` e execute:
 
 ---
 
-## PASSO 3 — Rodar a aplicação
+## PASSO 3: Rodar a aplicação
 
 ```bash
 mvn spring-boot:run
@@ -73,7 +73,7 @@ A API sobe na porta **8081**.
 
 ---
 
-## PASSO 4 — Testar
+## PASSO 4: Testar
 
 ### Gerar token
 ```bash
